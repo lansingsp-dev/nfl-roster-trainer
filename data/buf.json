@@ -1,0 +1,611 @@
+{
+  "schema": 1,
+  "team": "BUF",
+  "revision": 1,
+  "season": 2026,
+  "week": 16,
+  "reviewedAt": "2026-12-23T21:31:29Z",
+  "count": 75,
+  "members": [
+    {
+      "id": "gsis:00-0039901",
+      "name": "Keon Coleman",
+      "number": 0,
+      "position": "WR",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040709",
+      "name": "Maxwell Hairston",
+      "number": 1,
+      "position": "CB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0034827",
+      "name": "DJ Moore",
+      "number": 2,
+      "position": "WR",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0036888",
+      "name": "Damar Hamlin",
+      "number": 3,
+      "position": "S",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0037248",
+      "name": "James Cook III",
+      "number": 4,
+      "position": "RB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0036988",
+      "name": "Joshua Palmer",
+      "number": 5,
+      "position": "WR",
+      "status": "ir",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0038582",
+      "name": "Clayton Tune",
+      "number": 6,
+      "position": "QB",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039875",
+      "name": "Ray Davis",
+      "number": 7,
+      "position": "RB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0037254",
+      "name": "Terrel Bernard",
+      "number": 8,
+      "position": "ILB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0034832",
+      "name": "Bradley Chubb",
+      "number": 9,
+      "position": "OLB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0037261",
+      "name": "Khalil Shakir",
+      "number": 10,
+      "position": "WR",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0034577",
+      "name": "Kyle Allen",
+      "number": 11,
+      "position": "QB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041443",
+      "name": "Skyler Bell",
+      "number": 13,
+      "position": "WR",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0038679",
+      "name": "Tyrell Shavers",
+      "number": 14,
+      "position": "WR",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0036914",
+      "name": "Greg Rousseau",
+      "number": 15,
+      "position": "OLB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0036162",
+      "name": "Tyler Bass",
+      "number": 16,
+      "position": "K",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0034857",
+      "name": "Josh Allen",
+      "number": 17,
+      "position": "QB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0034487",
+      "name": "Trent Sherfield",
+      "number": 18,
+      "position": "WR",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0035500",
+      "name": "Greg Dortch",
+      "number": 19,
+      "position": "WR",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039471",
+      "name": "Frank Gore Jr.",
+      "number": 20,
+      "position": "RB",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041391",
+      "name": "Davison Igbinosun",
+      "number": 21,
+      "position": "CB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0035632",
+      "name": "Amani Hooker",
+      "number": 22,
+      "position": "S",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0037034",
+      "name": "Dee Alford",
+      "number": 23,
+      "position": "CB",
+      "status": "ir",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039872",
+      "name": "Cole Bishop",
+      "number": 24,
+      "position": "S",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0036199",
+      "name": "Geno Stone",
+      "number": 25,
+      "position": "S",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0035537",
+      "name": "Ty Johnson",
+      "number": 26,
+      "position": "RB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0033884",
+      "name": "Tre'Davious White",
+      "number": 27,
+      "position": "CB",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0036037",
+      "name": "Sam Franklin Jr.",
+      "number": 28,
+      "position": "DB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041086",
+      "name": "Jalon Kilgore",
+      "number": 29,
+      "position": "S",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039692",
+      "name": "Dell Pettus",
+      "number": 31,
+      "position": "S",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039469",
+      "name": "Te'Cory Couch",
+      "number": 33,
+      "position": "DB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0038521",
+      "name": "Reese Taylor",
+      "number": 35,
+      "position": "DB",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040192",
+      "name": "Jordan Hancock",
+      "number": 37,
+      "position": "DB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041126",
+      "name": "Tommy Doman Jr.",
+      "number": 39,
+      "position": "P",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041275",
+      "name": "Kani Walker",
+      "number": 41,
+      "position": "CB",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0038557",
+      "name": "Dorian Williams",
+      "number": 42,
+      "position": "ILB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040197",
+      "name": "Dorian Strong",
+      "number": 43,
+      "position": "CB",
+      "status": "reserve",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039763",
+      "name": "Joe Andreessen",
+      "number": 44,
+      "position": "ILB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040567",
+      "name": "Brock Lampe",
+      "number": 45,
+      "position": "RB",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0037288",
+      "name": "Christian Benford",
+      "number": 47,
+      "position": "CB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040362",
+      "name": "Keonta Jenkins",
+      "number": 49,
+      "position": "ILB",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0036378",
+      "name": "Mike Danna",
+      "number": 51,
+      "position": "OLB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041444",
+      "name": "Kaleb Elarms-Orr",
+      "number": 52,
+      "position": "LB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0036391",
+      "name": "Lloyd Cushenberry",
+      "number": 53,
+      "position": "C",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0031550",
+      "name": "Shaq Thompson",
+      "number": 54,
+      "position": "ILB",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0035933",
+      "name": "Michael Hoecht",
+      "number": 55,
+      "position": "OLB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039879",
+      "name": "Javon Solomon",
+      "number": 56,
+      "position": "OLB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041128",
+      "name": "Ar'maj Reed-Adams",
+      "number": 60,
+      "position": "G",
+      "status": "ir",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0034261",
+      "name": "Austin Corbett",
+      "number": 63,
+      "position": "G/C",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0038548",
+      "name": "O'Cyrus Torrence",
+      "number": 64,
+      "position": "G",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0038633",
+      "name": "Nick Broeker",
+      "number": 65,
+      "position": "G",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0035679",
+      "name": "Connor McGovern",
+      "number": 66,
+      "position": "C/G",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039930",
+      "name": "Travis Clayton",
+      "number": 67,
+      "position": "DL",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039882",
+      "name": "Tylan Grable",
+      "number": 68,
+      "position": "T/G",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0032497",
+      "name": "Reid Ferguson",
+      "number": 69,
+      "position": "LS",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0037428",
+      "name": "Alec Anderson",
+      "number": 70,
+      "position": "C/G",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0038099",
+      "name": "Phidarian Mathis",
+      "number": 72,
+      "position": "DL",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0033904",
+      "name": "Dion Dawkins",
+      "number": 73,
+      "position": "T",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041548",
+      "name": "Jude Bowry",
+      "number": 74,
+      "position": "T/G",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0036976",
+      "name": "Spencer Brown",
+      "number": 79,
+      "position": "T",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040363",
+      "name": "Keleki Latu",
+      "number": 83,
+      "position": "TE",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041272",
+      "name": "Ja'Mori Maclin",
+      "number": 84,
+      "position": "WR",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040194",
+      "name": "Jackson Hawes",
+      "number": 85,
+      "position": "TE",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0038933",
+      "name": "Dalton Kincaid",
+      "number": 86,
+      "position": "TE",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0035689",
+      "name": "Dawson Knox",
+      "number": 88,
+      "position": "TE",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040361",
+      "name": "Stephen Gosnell",
+      "number": 89,
+      "position": "WR",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039873",
+      "name": "DeWayne Carter",
+      "number": 90,
+      "position": "DL",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0035230",
+      "name": "Ed Oliver",
+      "number": 91,
+      "position": "DL",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041091",
+      "name": "Zane Durant",
+      "number": 92,
+      "position": "DL",
+      "status": "ir",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040132",
+      "name": "Landon Jackson",
+      "number": 94,
+      "position": "DL",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040710",
+      "name": "Deone Walker",
+      "number": 96,
+      "position": "DL",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0035667",
+      "name": "Greg Gaines",
+      "number": 97,
+      "position": "DL",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040724",
+      "name": "T.J. Sanders",
+      "number": 98,
+      "position": "DL",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041036",
+      "name": "TJ Parker",
+      "number": 99,
+      "position": "OLB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0038635",
+      "name": "Andre Jones Jr.",
+      "number": null,
+      "position": "OLB",
+      "status": "practice",
+      "assignment": 1
+    }
+  ]
+}
