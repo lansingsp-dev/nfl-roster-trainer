@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "team": "BUF",
-  "revision": 1,
+  "revision": 2,
   "season": 2026,
   "week": 16,
-  "reviewedAt": "2026-12-23T21:31:29Z",
+  "reviewedAt": "2026-12-26T16:44:15Z",
   "count": 75,
   "members": [
     {
@@ -580,7 +580,7 @@
       "name": "Greg Gaines",
       "number": 97,
       "position": "DL",
-      "status": "active",
+      "status": "ir",
       "assignment": 1
     },
     {
@@ -607,5 +607,255 @@
       "status": "practice",
       "assignment": 1
     }
-  ]
+  ],
+  "depth": {
+    "updated": "2026-12-26T07:01:15Z",
+    "slots": [
+      {
+        "role": "QB",
+        "revision": 1,
+        "order": [
+          "gsis:00-0034857",
+          "gsis:00-0034577"
+        ]
+      },
+      {
+        "role": "RB",
+        "revision": 1,
+        "order": [
+          "gsis:00-0037248",
+          "gsis:00-0039875",
+          "gsis:00-0035537"
+        ]
+      },
+      {
+        "role": "WR1",
+        "revision": 1,
+        "order": [
+          "gsis:00-0034827",
+          "gsis:00-0041443",
+          "gsis:00-0036988"
+        ]
+      },
+      {
+        "role": "WR2",
+        "revision": 1,
+        "order": [
+          "gsis:00-0037261",
+          "gsis:00-0035500"
+        ]
+      },
+      {
+        "role": "WR3",
+        "revision": 1,
+        "order": [
+          "gsis:00-0039901",
+          "gsis:00-0038679"
+        ]
+      },
+      {
+        "role": "TE",
+        "revision": 1,
+        "order": [
+          "gsis:00-0038933",
+          "gsis:00-0035689",
+          "gsis:00-0040194",
+          "gsis:00-0040363"
+        ]
+      },
+      {
+        "role": "LT",
+        "revision": 1,
+        "order": [
+          "gsis:00-0033904",
+          "gsis:00-0039882",
+          "gsis:00-0041548"
+        ]
+      },
+      {
+        "role": "LG",
+        "revision": 1,
+        "order": [
+          "gsis:00-0037428",
+          "gsis:00-0034261"
+        ]
+      },
+      {
+        "role": "C",
+        "revision": 1,
+        "order": [
+          "gsis:00-0035679",
+          "gsis:00-0036391"
+        ]
+      },
+      {
+        "role": "RG",
+        "revision": 1,
+        "order": [
+          "gsis:00-0038548",
+          "gsis:00-0034261",
+          "gsis:00-0041128"
+        ]
+      },
+      {
+        "role": "RT",
+        "revision": 1,
+        "order": [
+          "gsis:00-0036976",
+          "gsis:00-0039882"
+        ]
+      },
+      {
+        "role": "LDE",
+        "revision": 1,
+        "order": [
+          "gsis:00-0040724",
+          "gsis:00-0040132",
+          "gsis:00-0038099"
+        ]
+      },
+      {
+        "role": "NT",
+        "revision": 1,
+        "order": [
+          "gsis:00-0040710",
+          "gsis:00-0035667"
+        ]
+      },
+      {
+        "role": "RDE",
+        "revision": 1,
+        "order": [
+          "gsis:00-0035230",
+          "gsis:00-0039873",
+          "gsis:00-0041091"
+        ]
+      },
+      {
+        "role": "WLB",
+        "revision": 1,
+        "order": [
+          "gsis:00-0036914",
+          "gsis:00-0035933",
+          "gsis:00-0036378"
+        ]
+      },
+      {
+        "role": "LILB",
+        "revision": 1,
+        "order": [
+          "gsis:00-0038557",
+          "gsis:00-0041444"
+        ]
+      },
+      {
+        "role": "RILB",
+        "revision": 1,
+        "order": [
+          "gsis:00-0037254",
+          "gsis:00-0039763"
+        ]
+      },
+      {
+        "role": "SLB",
+        "revision": 1,
+        "order": [
+          "gsis:00-0034832",
+          "gsis:00-0041036",
+          "gsis:00-0039879"
+        ]
+      },
+      {
+        "role": "LCB",
+        "revision": 1,
+        "order": [
+          "gsis:00-0037288",
+          "gsis:00-0037034",
+          "gsis:00-0033884",
+          "gsis:00-0040197"
+        ]
+      },
+      {
+        "role": "RCB",
+        "revision": 1,
+        "order": [
+          "gsis:00-0041391",
+          "gsis:00-0040709"
+        ]
+      },
+      {
+        "role": "SS",
+        "revision": 1,
+        "order": [
+          "gsis:00-0035632",
+          "gsis:00-0036888",
+          "gsis:00-0036037"
+        ]
+      },
+      {
+        "role": "FS",
+        "revision": 1,
+        "order": [
+          "gsis:00-0039872",
+          "gsis:00-0040192",
+          "gsis:00-0041086"
+        ]
+      },
+      {
+        "role": "NB",
+        "revision": 1,
+        "order": [
+          "gsis:00-0040192",
+          "gsis:00-0039469"
+        ]
+      },
+      {
+        "role": "K",
+        "revision": 1,
+        "order": [
+          "gsis:00-0036162"
+        ]
+      },
+      {
+        "role": "P",
+        "revision": 1,
+        "order": [
+          "gsis:00-0041126"
+        ]
+      },
+      {
+        "role": "H",
+        "revision": 1,
+        "order": [
+          "gsis:00-0041126"
+        ]
+      },
+      {
+        "role": "LS",
+        "revision": 1,
+        "order": [
+          "gsis:00-0032497"
+        ]
+      },
+      {
+        "role": "PR",
+        "revision": 1,
+        "order": [
+          "gsis:00-0035500",
+          "gsis:00-0037034",
+          "gsis:00-0039875",
+          "gsis:00-0037261"
+        ]
+      },
+      {
+        "role": "KR",
+        "revision": 1,
+        "order": [
+          "gsis:00-0039875",
+          "gsis:00-0035500",
+          "gsis:00-0035537"
+        ]
+      }
+    ]
+  }
 }
