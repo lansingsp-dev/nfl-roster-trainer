@@ -1,7 +1,7 @@
 // Build replaces the asset list and version after Vite has hashed the output.
-const urls = ["index.html","manifest.webmanifest","licenses.txt","icon.svg","icon-192.png","icon-512.png","icon-180.png","assets/index-CtnZ30Mm.css","assets/index-GF8Ei7LJ.js","assets/orchard-park-B3TQSuqc.png"].map((file) => new URL(file, self.registration.scope).href)
+const urls = ["index.html","manifest.webmanifest","licenses.txt","icon.svg","icon-192.png","icon-512.png","icon-180.png","assets/index-CBLBb084.js","assets/index-CyFJBMgb.css","assets/orchard-park-B3TQSuqc.png"].map((file) => new URL(file, self.registration.scope).href)
 const prefix = 'nfl-roster-trainer:' + self.registration.scope + ':'
-const name = prefix + 'd9578778daebc57e'
+const name = prefix + '85c4cbe2f83c3d03'
 const home = new URL('index.html', self.registration.scope).href
 self.addEventListener('install', (event) => {
   event.waitUntil(
