@@ -1,13 +1,13 @@
 // Build replaces the asset list and version after Vite has hashed the output.
-const urls = ["index.html","manifest.webmanifest","licenses.txt","icon.svg","icon-192.png","icon-512.png","icon-180.png","assets/index-Bpz8H6Wx.js","assets/index-nAwPmfHW.css","assets/orchard-park-B3TQSuqc.png"].map((file) => new URL(file, self.registration.scope).href)
+const urls = ["index.html","manifest.webmanifest","licenses.txt","icon.svg","icon-192.png","icon-512.png","icon-180.png","assets/index-7Z7RhDH3.css","assets/index-cTqT5bSF.js","assets/orchard-park-B3TQSuqc.png"].map((file) => new URL(file, self.registration.scope).href)
 const prefix = 'nfl-roster-trainer:' + self.registration.scope + ':'
-const name = prefix + '894f2d71ece1c593'
+const name = prefix + '20d8f80a2a23a329'
 const home = new URL('index.html', self.registration.scope).href
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches
-      .open(name)
-      .then((cache) => cache.addAll(urls.map((url) => new Request(url, { cache: 'reload' })))),
+    caches.open(name).then((cache) =>
+      cache.addAll(urls.map((url) => new Request(url, { cache: 'reload' }))),
+    ),
   )
 })
 // New shells wait for the previous clients to close so active rounds stay on one build.
