@@ -1,0 +1,897 @@
+{
+  "schema": 1,
+  "team": "MIA",
+  "revision": 1,
+  "season": 2026,
+  "week": 16,
+  "reviewedAt": "2026-12-27T22:26:48Z",
+  "count": 80,
+  "members": [
+    {
+      "id": "gsis:00-0032065",
+      "name": "Bradley Pinion",
+      "number": 48,
+      "position": "P",
+      "status": "ir",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0034161",
+      "name": "Daniel Carlson",
+      "number": 38,
+      "position": "K",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0034285",
+      "name": "Zach Sieler",
+      "number": 92,
+      "position": "DL",
+      "status": "ir",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0034779",
+      "name": "Ronnie Harrison Jr.",
+      "number": 56,
+      "position": "ILB",
+      "status": "ir",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0036159",
+      "name": "Josh Uche",
+      "number": 9,
+      "position": "DE",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0036171",
+      "name": "Aaron Brewer",
+      "number": 55,
+      "position": "C",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0036248",
+      "name": "Austin Jackson",
+      "number": 73,
+      "position": "T",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0036362",
+      "name": "Willie Gay Jr.",
+      "number": 40,
+      "position": "ILB/OLB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0036387",
+      "name": "Jalen Reagor",
+      "number": 88,
+      "position": "WR",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0036409",
+      "name": "Jordyn Brooks",
+      "number": 20,
+      "position": "ILB/OLB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0036677",
+      "name": "Zayne Anderson",
+      "number": 23,
+      "position": "S",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0036682",
+      "name": "Malik Herring",
+      "number": 90,
+      "position": "DE",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0037078",
+      "name": "Cole Turner",
+      "number": 87,
+      "position": "TE",
+      "status": "ir",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0037252",
+      "name": "Greg Dulcich",
+      "number": 85,
+      "position": "TE",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0037280",
+      "name": "Matthew Butler",
+      "number": 91,
+      "position": "DT",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0037549",
+      "name": "Darrell Baker Jr.",
+      "number": 22,
+      "position": "CB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0037666",
+      "name": "Jalen Tolbert",
+      "number": 1,
+      "position": "WR",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0037686",
+      "name": "Tucker Addington",
+      "number": 46,
+      "position": "LS",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0038128",
+      "name": "Malik Willis",
+      "number": 2,
+      "position": "QB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0038429",
+      "name": "Liam Anderson",
+      "number": 50,
+      "position": "ILB",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0038684",
+      "name": "Ethan Bonner",
+      "number": 27,
+      "position": "CB",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0038930",
+      "name": "Carlos Washington Jr.",
+      "number": 26,
+      "position": "RB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039040",
+      "name": "De'Von Achane",
+      "number": 28,
+      "position": "RB",
+      "status": "ir",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039071",
+      "name": "Tyrique Stevenson",
+      "number": 29,
+      "position": "CB",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039155",
+      "name": "BJ Ojulari",
+      "number": 51,
+      "position": "DE",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039156",
+      "name": "JuJu Brents",
+      "number": 8,
+      "position": "CB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039174",
+      "name": "Chukwuebuka Godrick",
+      "number": 79,
+      "position": "T",
+      "status": "ir",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039262",
+      "name": "Gottlieb Ayedze",
+      "number": 72,
+      "position": "T",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039269",
+      "name": "James Ester",
+      "number": 65,
+      "position": "G",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039291",
+      "name": "Eric Watts",
+      "number": 95,
+      "position": "DE",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039383",
+      "name": "Jaylin Simpson",
+      "number": 32,
+      "position": "CB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039390",
+      "name": "Marcellas Dial Jr.",
+      "number": 24,
+      "position": "CB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039477",
+      "name": "Jack Browning",
+      "number": 31,
+      "position": "P",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039485",
+      "name": "Andrew Meyer",
+      "number": 60,
+      "position": "C",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039532",
+      "name": "Julius Wood",
+      "number": 25,
+      "position": "S",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039743",
+      "name": "Jordan Jefferson",
+      "number": 98,
+      "position": "DT",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039832",
+      "name": "Jarrett Kingston",
+      "number": 62,
+      "position": "G/T",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039839",
+      "name": "Christian Haynes",
+      "number": 64,
+      "position": "G",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039863",
+      "name": "Caedan Wallace",
+      "number": 77,
+      "position": "G/T",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039874",
+      "name": "Jaylen Wright",
+      "number": 5,
+      "position": "RB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039880",
+      "name": "Malik Washington",
+      "number": 6,
+      "position": "WR",
+      "status": "ir",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039899",
+      "name": "Patrick Paul",
+      "number": 52,
+      "position": "T",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0039911",
+      "name": "Chop Robinson",
+      "number": 44,
+      "position": "DE",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040014",
+      "name": "Kyle McCord",
+      "number": 14,
+      "position": "QB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040066",
+      "name": "Jackson Woodard",
+      "number": 42,
+      "position": "ILB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040094",
+      "name": "Tre Watson",
+      "number": 87,
+      "position": "TE",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040127",
+      "name": "Kenneth Grant",
+      "number": 78,
+      "position": "DL",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040175",
+      "name": "Jordan Phillips",
+      "number": 94,
+      "position": "DL",
+      "status": "ir",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040178",
+      "name": "Jason Marshall Jr.",
+      "number": 4,
+      "position": "CB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040182",
+      "name": "Dante Trader Jr.",
+      "number": 11,
+      "position": "S",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040198",
+      "name": "Ollie Gordon II",
+      "number": 0,
+      "position": "RB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040248",
+      "name": "Zeek Biggers",
+      "number": 93,
+      "position": "DL",
+      "status": "ir",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040268",
+      "name": "Major Burns",
+      "number": 43,
+      "position": "S",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040302",
+      "name": "AJ Henning",
+      "number": 82,
+      "position": "WR",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040398",
+      "name": "Brady Cook",
+      "number": 15,
+      "position": "QB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040414",
+      "name": "Junior Tafuna",
+      "number": 96,
+      "position": "DL",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040655",
+      "name": "Keith Cooper Jr.",
+      "number": 97,
+      "position": "DL",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040742",
+      "name": "Jonah Savaiinaea",
+      "number": 71,
+      "position": "G",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0040753",
+      "name": "Will Sheppard",
+      "number": 81,
+      "position": "WR",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041077",
+      "name": "Justin Joly",
+      "number": 80,
+      "position": "TE",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041096",
+      "name": "Kaytron Allen",
+      "number": 30,
+      "position": "RB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041136",
+      "name": "Rene Konga",
+      "number": 95,
+      "position": "DL",
+      "status": "ir",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041159",
+      "name": "Rodney McGraw",
+      "number": 59,
+      "position": "DE",
+      "status": "ir",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041205",
+      "name": "Brady Boyd",
+      "number": 84,
+      "position": "WR",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041330",
+      "name": "Alan Herron",
+      "number": 70,
+      "position": "T",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041366",
+      "name": "Jameson Geers",
+      "number": 45,
+      "position": "TE",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041436",
+      "name": "DJ Herman",
+      "number": 34,
+      "position": "FB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041521",
+      "name": "Kadyn Proctor",
+      "number": 74,
+      "position": "G/T",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041522",
+      "name": "Jacob Rodriguez",
+      "number": 10,
+      "position": "ILB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041523",
+      "name": "Caleb Douglas",
+      "number": 7,
+      "position": "WR",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041524",
+      "name": "Will Kacmarek",
+      "number": 89,
+      "position": "TE",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041525",
+      "name": "Chris Bell",
+      "number": 18,
+      "position": "WR",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041526",
+      "name": "Trey Moore",
+      "number": 17,
+      "position": "DE/ILB/OLB",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041527",
+      "name": "Kyle Louis",
+      "number": 19,
+      "position": "S",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041528",
+      "name": "Michael Taaffe",
+      "number": 16,
+      "position": "S",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041529",
+      "name": "Kevin Coleman Jr.",
+      "number": 21,
+      "position": "WR",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041530",
+      "name": "DJ Campbell",
+      "number": 63,
+      "position": "G",
+      "status": "practice",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041531",
+      "name": "Max Llewellyn",
+      "number": 57,
+      "position": "DE",
+      "status": "active",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041533",
+      "name": "Chris Johnson",
+      "number": 3,
+      "position": "CB",
+      "status": "ir",
+      "assignment": 1
+    },
+    {
+      "id": "gsis:00-0041579",
+      "name": "Seydou Traore",
+      "number": 83,
+      "position": "TE",
+      "status": "ir",
+      "assignment": 1
+    }
+  ],
+  "depth": {
+    "front": "4-3",
+    "fullback": true,
+    "updated": "2026-12-27T17:01:14Z",
+    "slots": [
+      {
+        "role": "QB",
+        "revision": 1,
+        "order": [
+          "gsis:00-0038128",
+          "gsis:00-0040014",
+          "gsis:00-0040398"
+        ]
+      },
+      {
+        "role": "RB",
+        "revision": 1,
+        "order": [
+          "gsis:00-0040198",
+          "gsis:00-0039874",
+          "gsis:00-0041096",
+          "gsis:00-0038930"
+        ]
+      },
+      {
+        "role": "FB",
+        "revision": 1,
+        "order": [
+          "gsis:00-0041436"
+        ]
+      },
+      {
+        "role": "TE",
+        "revision": 1,
+        "order": [
+          "gsis:00-0037252",
+          "gsis:00-0041524",
+          "gsis:00-0041077"
+        ]
+      },
+      {
+        "role": "WR1",
+        "revision": 1,
+        "order": [
+          "gsis:00-0041523"
+        ]
+      },
+      {
+        "role": "WR2",
+        "revision": 1,
+        "order": [
+          "gsis:00-0041525",
+          "gsis:00-0037666"
+        ]
+      },
+      {
+        "role": "WR3",
+        "revision": 1,
+        "order": [
+          "gsis:00-0041529",
+          "gsis:00-0036387"
+        ]
+      },
+      {
+        "role": "LT",
+        "revision": 1,
+        "order": [
+          "gsis:00-0039899",
+          "gsis:00-0041330"
+        ]
+      },
+      {
+        "role": "LG",
+        "revision": 1,
+        "order": [
+          "gsis:00-0041521",
+          "gsis:00-0039832"
+        ]
+      },
+      {
+        "role": "C",
+        "revision": 1,
+        "order": [
+          "gsis:00-0036171",
+          "gsis:00-0039485"
+        ]
+      },
+      {
+        "role": "RG",
+        "revision": 1,
+        "order": [
+          "gsis:00-0040742",
+          "gsis:00-0039863",
+          "gsis:00-0039839"
+        ]
+      },
+      {
+        "role": "RT",
+        "revision": 1,
+        "order": [
+          "gsis:00-0036248",
+          "gsis:00-0039863"
+        ]
+      },
+      {
+        "role": "LDE",
+        "revision": 1,
+        "order": [
+          "gsis:00-0039911",
+          "gsis:00-0036682",
+          "gsis:00-0039291"
+        ]
+      },
+      {
+        "role": "LDT",
+        "revision": 1,
+        "order": [
+          "gsis:00-0040655"
+        ]
+      },
+      {
+        "role": "RDT",
+        "revision": 1,
+        "order": [
+          "gsis:00-0040127",
+          "gsis:00-0039743",
+          "gsis:00-0040414"
+        ]
+      },
+      {
+        "role": "RDE",
+        "revision": 1,
+        "order": [
+          "gsis:00-0036159",
+          "gsis:00-0041531"
+        ]
+      },
+      {
+        "role": "WLB",
+        "revision": 1,
+        "order": [
+          "gsis:00-0036409",
+          "gsis:00-0041526"
+        ]
+      },
+      {
+        "role": "MLB",
+        "revision": 1,
+        "order": [
+          "gsis:00-0041522",
+          "gsis:00-0040066"
+        ]
+      },
+      {
+        "role": "SLB",
+        "revision": 1,
+        "order": [
+          "gsis:00-0036362"
+        ]
+      },
+      {
+        "role": "LCB",
+        "revision": 1,
+        "order": [
+          "gsis:00-0040178",
+          "gsis:00-0039383"
+        ]
+      },
+      {
+        "role": "RCB",
+        "revision": 1,
+        "order": [
+          "gsis:00-0039156",
+          "gsis:00-0037549",
+          "gsis:00-0039390"
+        ]
+      },
+      {
+        "role": "NB",
+        "revision": 1,
+        "order": [
+          "gsis:00-0039383"
+        ]
+      },
+      {
+        "role": "SS",
+        "revision": 1,
+        "order": [
+          "gsis:00-0040182",
+          "gsis:00-0041527",
+          "gsis:00-0039532"
+        ]
+      },
+      {
+        "role": "FS",
+        "revision": 1,
+        "order": [
+          "gsis:00-0041528",
+          "gsis:00-0036677"
+        ]
+      },
+      {
+        "role": "K",
+        "revision": 1,
+        "order": [
+          "gsis:00-0034161"
+        ]
+      },
+      {
+        "role": "P",
+        "revision": 1,
+        "order": [
+          "gsis:00-0039477"
+        ]
+      },
+      {
+        "role": "H",
+        "revision": 1,
+        "order": [
+          "gsis:00-0039477"
+        ]
+      },
+      {
+        "role": "LS",
+        "revision": 1,
+        "order": [
+          "gsis:00-0037686"
+        ]
+      },
+      {
+        "role": "PR",
+        "revision": 1,
+        "order": [
+          "gsis:00-0041529"
+        ]
+      },
+      {
+        "role": "KR",
+        "revision": 1,
+        "order": [
+          "gsis:00-0039874",
+          "gsis:00-0041096"
+        ]
+      }
+    ]
+  }
+}
